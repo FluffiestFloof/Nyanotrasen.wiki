@@ -1,4 +1,4 @@
-Welcome to Space Station 14! You and your crewmates have just started your shift aboard a [[Nanotrasen]] [[Maps|space station]]. Each of you has a [[Jobs|job to do]], hopefully having fun in the process.
+Welcome to Space Station 14! You and your crewmates have just started your shift aboard a [[Nanotrasen]] [[Maps|space station]]. Each of you has a [[job to do|Jobs]], hopefully having fun in the process.
 
 Please make sure you understand the [[Server Rules]], which you can see at any time by pressing {{key press|F1}}.
 
